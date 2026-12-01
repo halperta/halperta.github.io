@@ -1,101 +1,63 @@
 ---
-title: "Sabbatical"
+title: "Writing Together"
 image: 
   path: /images/img_proj/takeaction-post.png
-  thumbnail: /images/img_proj/trill.png
+  thumbnail: /images/img_proj/purpose-post.png
 categories:
   - Public Writing
 tags:
   - Labor
   - Advocacy
 ---
-In March of 2025, I left my job as a Senior Program Officer at the National Endowment for the Humanities. 
 
-My ability to walk away from what had long been a great job was inspired in part by my brilliant colleague Becca Quon. In 2024, Becca wrote [a blog post]((https://beccaquon.com/projects/sabbatical/)) about her decision to leave her position for a self-funded sabbatical. I thought about the post often, and promised myself that if I ever left NEH, I would do the same.
+*TLDR: In which I describe the semi-open reader review process that I used for my current WIP/book manuscript, what I loved about it, and what I learned. [Sign up for projects updates here.](https://docs.google.com/forms/d/e/1FAIpQLSfu-xSzGFL-9bJEWA5d-aUgq-WetvVR41bf7A82gw5Rb91xWQ/viewform)*
 
-A year has passed, and it's time for me to fulfill that commitment. Here are my reflection on how and why I left NEH, what I did next, and where I'm at now.
+Late last fall, at the invitation of my friend Katie Myers, I attended a table read for Katie's work in progress, a play called [*Dog Song.*](https://www.instagram.com/dogsongplay/) 
 
-# Why I left NEH
-When I read Becca's blog post for the first time, I thought that one day I too would feel like I had accomplished everything I wanted at NEH, and that it was time for a change. When that happened, I hoped I would have the courage to leave.
+In case you, like me, have never been to a table read before, let me tell you how it went. In this case, Katie had invited friends and community members to help workshop the script. For the first hour, as we sat at tables and drank mint tea, actors sat around a table and read through the text. Then we joined Katie and the actors for a critical discussion of the project, based on Liz Lerman's [Critical Response Process](https://lizlerman.com/critical-response-process/) and moderated by [Rachel Milford](https://cattywampuspuppets.org/). 
 
-You could say that after five years at NEH, I had hit that point. I was seven years out from my PhD. In a different world, I would be going up for tenure and planning for a sabbatical. I had a book to write and big dreams for myself and I was very, very tired. 
+I have been a writer for almost twenty years, and I have experienced many different kinds of critique, from teachers, writing workshops, friends, editors, and peer reviewers. But I had never experienced anything quite like this. It was an experience of collective witnessing, of shared joy, and of an enthusiastic commitment to bringing the work to excellence. It was deeply vulnerable, and it can't have been free of stress for the people involved. But from where I was sitting it was also deeply affirming. *This work matters,* everyone seemed to be saying. *Let us help you make it great.*
 
-The context is a little different than that, though, because the 2024 presidential election changed things dramatically. The minute that the Trump administration took office, I stopped being able to do my job. Instead, I was spending most of my time trying to figure out how to respond to blatantly discriminatory attempts to cancel so-called DEIA grants, fielding labor concerns from my colleagues, and trying to figure out how to organize against a Reduction in Force (federal layoffs). 
+I left with a question: how can I make my own writing process more like this?
 
-I left my job at the end of March. Within three months, over 1400 awards would be terminated. [(In a surprise to no one, this was recently found to be unconstitutional.)](https://www.nytimes.com/2026/05/07/arts/neh-grants-lawsuit-doge.html) Some seventy percent of union members would be laid off. The grant program that I had spent two years designing and launching would be cancelled. The Office of Data and Evaluation, which I spent three years helping to establish, would be shut down. 
+## Critical Response
+The point of this post is to tell you about how I tried to adapt what I learned from Katie and Rachel into my own writing process as a writer of nonfiction prose. I hope it will be of interest for other people who are exploring different ways of writing in community, and to anyone who helped me out.
 
-All of this is to say that my departure was not one of personal or professional triumph. I left broken-hearted, traumatized, and feeling really guilty about the people I had left behind.
+The book project I've been working on is about finding meaningful work under capitalism. *Higher Calling* [began as a zine](https://halperta.com/shalperta%20press/purpose/) written specifically for scholars in the humanities. In its expanded form, it is for anyone working in (or aspiring to work in, or in a toxic relationship with, or heartbroken by) the mission-oriented professions. Situated somewhere between critical analysis and self help, my hope is that it will be a salve and a guide for all of us as we try to navigate hard decisions under impossible conditions, while still insisting on meaning and financial solvency and joy.
 
-# What It Took To Leave
-Because I left of my own volition, and was not RIFed, I did not receive any kind of severance pay or unemployment benefits. I also do not have a domestic partner, which means I do not have a second income or source of health insurance.
+Because this book has such a broad audience, it felt important that I take time to hear from people from across the professional spectrum on how the writing landed. At first, I considered an open peer review, like what I had seen from my colleagues [Kathleen Fitzpatrick](https://kfitz.info/) and [Brandon Walsh](https://walshbr.com/). (Read [Brandon's new book, Embedded Pedagogies, here](https://www.openbookpublishers.com/books/10.11647/obp.0544)!) But I wanted something that would be both more intimate and more structured. I also wasn't sure I wanted my drafts on the internet for everyone to see and for AI to consume.
 
-To be able to afford time off, I depended entirely on my own savings, which was an incredible privilege. Like Becca, I worked with a financial planner. [Kaylie, my financial planner,](https://butchonabudget.com/) is currently not taking clients. [Here's the link to Becca's](https://www.moneypositive.com/). I literally cannot recommend this enough. It was life changing.
+I also considered the possibility of holding public readings and workshops, similar to a table read. I liked the idea of collective thinking and of holding a shared space. But while I hope my writing is engaging, I felt that it was too dense to be read out loud like that. I also thought it would be a little too vulnerable for me.
 
-Kaylie and I determined that my expenses were about $5,500 per month. To take six months off, I would need $33,000. I decided to set aside $40,000 so that I could live comfortably during this time.
+The compromise I settled on was to develop an asynchronous review process in which readers would be invited to read a single chapter (25-30 pages) and provide feedback using [an online form](https://docs.google.com/forms/d/1uCablCrBt-7AFjiri2ifGvVoIVkCB88cn0O7MX5_L7k/edit) based on the Liz Lerman model. I wanted to preserve what I learned from Katie and Rachel about soliciting feedback in a way that is accessible to people who are not experienced editors, that generates useful input for me as a writer, and that comes from a place of generous reading. 
 
-My major expenses included:
-* Rent and utilities
-* Marketplace health insurance, rental insurance, and car insurance
-* Personal and pet expenses like groceries, cat food, vet
-* Donations and subscriptions
-* Luxuries like eating out, going to shows, and traveling
+Overall, I feel that my process worked. I got incredibly useful feedback about where my project was resonating and where it could become stronger. And I learned so much about my potential future readers and how I can write a book that better speaks to their experiences and concerns.
 
-In my mind, at the end of six months, I would have a job again, and so although it felt terrifying, it would be okay to spend all this money. As you will see, this was not the case. Fortunately, I had enough savings to float me for a few more months. My parents gifted me $15,000 unexpectedly, and I was able to pick up a summer class at the local university, which paid $6,000 before taxes. Finally, I was able to cut my expenses down to about $4,500 per month. This is because I live in Tennessee and, another great privilege, I do not have any debt.
+## What I learned
+Over the past six months, as I finished each chapter of my manuscript, I sent it off to readers, offering a deadline 1-2 months out. My vision was that I would be able to stagger chapter writing and chapter revisions. But this was wildly overambitious. In the end, I wasn't able to start significant revisions until after I had completed the entire manuscript.
 
-# Six-Month Sabbatical
-My vision for my time off was to take six months of sabbatical. My goals for this time were to recover from burnout, finish writing my book, and figure out what I wanted to do next.
+Still, the staggered review timeline was helpful. It was motivating to receive positive feedback throughout the process, especially when I was feeling bogged down and hopeless about new work. The feedback also shifted how I wrote new material. And the process kept me accountable to my deadlines, even though I did miss most of them.
 
-I knew in theory that burnout was a real thing, but I did not actually believe it until I tried to take a sabbatical. My plan was to take two months to rest and then spend four months writing and preparing to go back to work. 
+Over 45 people volunteered to read a chapter, and more than two thirds of them completed a feedback form, which is honestly pretty amazing. (Everyone is busy, and reading is hard.) Every single person who completed the form provided useful, actionable feedback, which is also amazing. After completing a holistic review of the feedback I received, here are some of the key highlights:
+* **I was able to identify the sections and sentences that people loved**, which was helpful for understanding how to talk about the book going forward, and for staying grounded and not throwing the whole thing in the trash. 
+* **Readers offered specific and easy-to-address recommendations,** like a chapter where the opening anecdote didn't resonate right, or two subheadings that had the same title, woops.
+* **Readers located areas that deserved additional elaboration.** Specifically, across several chapters, readers noted that my discussion of the role of disability was thin, and that my discussion of the apocalypse was overly glib.
+* **Readers highlighted areas that felt especially vulnerable or difficult to read.** I learned that discussions of wealth, poverty, and finances are especially sensitive, and require particularly thoughtful framing.
+* **Readers identified structural problems** that applied across all the chapters, like inconsistency in the transition between critical analysis and self-help style worksheets. 
+* **Nobody was mean.** Every reader was incredibly loving, generous, and thoughtful in their feedback.
 
-The time I took to rest was incredible. I jumped in my car and spent a month on the road, visiting friends and hiking solo in our public lands. I met up with beloved colleagues, friends, and family in Sedona, Flagstaff, Denver, Minneapolis, and Bloomington. I soaked alone in remote hot springs and camped next to bison and drove through blizzards and ate a donut at the wildlife refuge in Roswell, New Mexico, where I worked in 2003.
+## What's next
+I am currently completing a manuscript-wide revision process, which has involved following up on a long bibliography of recommended readings, incorporating new content, and making recommended edits. There are very few suggestions that emerged during the review process that I plan to discard.
 
-I went back home just in time for the birth of my favorite and only niece, and then travelled again. I spent a month in Mexico City at a friend's apartment, visiting museums and drinking coffee. I spent a month house sitting for my parents in New England, walking in some of my favorite forests. I went on a lot of cute dates and met some incredible people.
+My next step is to send the manuscript to an editor at a university press who has expressed interest. The editor will send the manuscript out for a more formal peer review process. An advantage of this step is that I will get that more holistic feedback on the manuscript. A fear, of course, is that the reviewers won't like what they read.
 
-Writing the book was harder. In fact, I made very little progress on my writing goals during those six months. This is what I mean when I say that burnout is real. I spent miserable, tortured hours trying to force myself to work. But nothing came. I have enough experience as a writer to know that this is not something you can demand. But I felt nauseaus with fear that I would go back to work without having finished this project.
+Whether with this press or elsewhere, I hope that this book will find a platform that will allow it to reach you all in the next year or two. I started this project because almost everyone I knew seemed to be struggling with some aspect of work, whether they were navigating a constricting profession, finding themselves forced out of a career they loved, or dealing with unhealthy workplace conditions. That has only become more true in the years since I started the project. 
 
-Figuring out what I wanted to do next was also very difficult. Or rather, it was complicated. 
+If you're interested in this work, you can [sign up for (extremely occasional) updates here](https://docs.google.com/forms/d/e/1FAIpQLSfu-xSzGFL-9bJEWA5d-aUgq-WetvVR41bf7A82gw5Rb91xWQ/viewform)! If the work resonates with you but you missed the chance to review a chapter, there will be other opportunities to be part of this project. And if you're interested in talking more about the feedback process, please reach out! I'd be glad to hear from you.
 
-Immediately, I knew that I wanted to reinvest in my community. When I finally stopped traveling in September, I decided to start a weekly coffee house, a free third space where people could gather and work and be in community. I partnered with my brother and sister-in-law on this project, which is maybe the best thing I have ever done. It is still operating, and is an incredible source of joy and comfort for me. Unfortunately, because it is free, it is by definition not a source of income.
+Thanks to everyone who participated in this review process (and a few people still reading) including: Aaron, Allena, Ally, Amanda, Asher H, Brandon, Brian, Claire, Clare, Cloud, Demetra, Elena, Emily, Haley, Hadassah, Jeffery, Jess, Joshua, Julie E, Julie F, Kim, Kristen, Lola, Luke, María Elizabeth, Maya, Maysan, Quinn, Ricki, Saul, and Terri.
 
-An opportunity also arose when three former NEH colleagues invited me to start a business together. We all had shared values and a commitment to ensuring that the cultural sector would continue to thrive during difficult times. In July of 2025, I flew to Washington, DC for a business retreat. We launched [Sidra Collaborative](https://sidracollaborative.com/) in September, and it has been an extraoardinary opportunity to work with funders and cultural organizations to build a better future for arts, culture, and the humanities.
 
-# And Then What Happened
-My six month sabbatical ended in October of 2025. This is where things got weird.
-
-Money immediately became a huge source of stress. I wanted to invest in a real future with Sidra, and we were starting to get contract work, but not enough to pay a living wage. In the meantime, I conducted informational interviews with colleagues. I met with the (free!) small business advisors at my local community college, and was able to do some [grant writing and developmental editing](https://halperta.com/categories/mentorship/). This helped to stretch out my remaining savings. 
-
-I also applied to full-time jobs, but I was not ready to take a position that didn't feel like a great fit. This was made infinitely more stressful by the fact that public discourse around the job market right now says that *everything is bad.*
-
-Writing immediately became easy. Six months turns out to have been how much time I needed to remember what it felt like to be energized around work. I finished the majority of my manuscript and started soliciting reader feedback and looking for publishers. This has been exciting and motivating and terrifying. This is not my first book (I was a ghostwriter many years ago), but it is the first manuscript that would be published under my own name. It turns out publishing your own book requires a lot of confidence and determination, especially when public discourse around publishing says that *everything is bad.* 
-
-The second six months of my sabbatical year are harder to describe than the first. I worked a lot, largely on short-term contracts that were really great but not quite enough money to live on. I deepened my commitment to friends and family and romantic partners. I woke up in the middle of the night in a panic because I didn't know how I would pay my expenses. I went on hikes and visited friends and read books and baked and volunteered. 
-
-I began to feel like I had a vision for the future, for myself and my career and my profession. I felt ready to take on leadership roles again, ones that would allow me to invest more deeply in work I believe in.
-
-# Where I Am Now
-When Becca published a post about her sabbatical year, she was able to announce that she had found a new job, one that was a great fit for her values and skills. I had imagined that my post would look similar. It does not.
-
-Fourteen months after I left NEH, I am still in some kind of limbo. I feel immense clarity around myself, my work, and my professional purpose. I feel immense gratitude for my relationships, my home, and the various paid and unpaid projects that I am part of. 
-
-But these are hard times. There is a lot that is scary, both globally and locally. I've been reading [Search Work](https://orbooks.com/catalog/search-work/) and feeling grateful to recognize how I fit into a much larger story of social and economic transformation. I've been rereading adrienne maree brown and reminding myself that god is change. I've been working hard to believe that there is a future for me and for the work I believe in, even when it's hard to see.
-
-If I had it to do over again, I might have preferred the option to leave my job later and under different circumstances. I would have liked to see my projects through. I would have liked to leave my workplace better than I found it.
-
-But I would leave again, when it was time, even if I still don't know exactly how it will all turn out. I would leave because I remain committed to the belief that time away from work is something all of us need and deserve. If leaving a job is something you are thinking about, I hope this is encouraging, even now.
-
-# Work with me
-If this inspired you in some way, consider [joining my mailing list.](https://docs.google.com/forms/d/e/1FAIpQLSfu-xSzGFL-9bJEWA5d-aUgq-WetvVR41bf7A82gw5Rb91xWQ/viewform?usp=header) I haven't sent any emails yet, but eventually plan to share occasional writing and other content about navigating justice-oriented careers under capitalism, including news about my (forthcoming?) book project.
-
-You can also hire me!
-* If you think you might want to invite me to guest lecture, give a talk, or run a workshop, send me an email. 
-* If you are working on your own writing project and could use editorial support, [learn more about my writing coaching and editorial services.](https://halperta.com/categories/editing/)
-* If you work in funding and philanthropy, consider [contracting with Sidra!](https://sidracollaborative.com/)
-* If are looking for a grantwriter, send me an email.
-
-# Just Some Photos From the Past Year
-But no photos of other people's faces because I try not to put my friends on the internet!
-
-{% include my-gallery.html folder="/images/sabbatical" %}
 
 
 
