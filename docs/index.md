@@ -18,7 +18,7 @@ I am a founding member of [Sidra Collaborative](https://sidracollaborative.com/)
 Want to get in touch? 
 - halperta@gmail.com
 - [halperta.bsky.social](https://bsky.app/profile/halperta.bsky.social)
-- [Newsletter sign up](https://docs.google.com/forms/d/e/1FAIpQLSfu-xSzGFL-9bJEWA5d-aUgq-WetvVR41bf7A82gw5Rb91xWQ/viewform?usp=header)
+- [Newsletter sign up](https://buttondown.com/halperta)
 <!-- - <del>Twitter: [@hralperta](https://twitter.com/hralperta/) </del> -->
 <br>
 
